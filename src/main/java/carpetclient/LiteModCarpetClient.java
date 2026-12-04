@@ -58,6 +58,7 @@ public class LiteModCarpetClient implements Tickable, LiteMod, PluginChannelList
             Config.resetToDefaults();
             VillageMarker.clearLists(0);
             ShowBoundingBoxes.clear();
+            CenterMarker.clear();
             GuiChunkGrid.instance = new GuiChunkGrid();
         }
     }

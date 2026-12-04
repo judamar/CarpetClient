@@ -27,6 +27,7 @@ public class MainRender {
             if (Config.villageMarkers) {
                 VillageMarker.RenderVillages(partialTicks);
             }
+            CenterMarker.render(partialTicks);
         } finally {
             mutex.unlock();
         }

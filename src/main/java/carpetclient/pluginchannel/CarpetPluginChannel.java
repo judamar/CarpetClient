@@ -1,6 +1,7 @@
 package carpetclient.pluginchannel;
 
 
+import carpetclient.CenterMarker;
 import carpetclient.coders.skyrising.PacketSplitter;
 import carpetclient.coders.zerox53ee71ebe11e.Chunkdata;
 import carpetclient.bugfix.PistonFix;
@@ -34,6 +35,7 @@ public class CarpetPluginChannel {
     public static final int PISTON_UPDATES = 6;
     public static final int RANDOMTICK_DISPLAY = 7;
     public static final int CUSTOM_RECIPES = 8;
+    public static final int CENTER_MARKERS = 9;
 
     /**
      * Packate receiver method to handle incoming messages.
@@ -82,6 +84,9 @@ public class CarpetPluginChannel {
         }
         if (CUSTOM_RECIPES == type) {
             CustomCrafting.addCustomRecipes(data);
+        }
+        if (CENTER_MARKERS == type) {
+            CenterMarker.update(data);
         }
     }
 
