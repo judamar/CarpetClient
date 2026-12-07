@@ -2,6 +2,7 @@ package carpetclient.pluginchannel;
 
 
 import carpetclient.CenterMarker;
+import carpetclient.EntityLabels;
 import carpetclient.coders.skyrising.PacketSplitter;
 import carpetclient.coders.zerox53ee71ebe11e.Chunkdata;
 import carpetclient.bugfix.PistonFix;
@@ -36,6 +37,7 @@ public class CarpetPluginChannel {
     public static final int RANDOMTICK_DISPLAY = 7;
     public static final int CUSTOM_RECIPES = 8;
     public static final int CENTER_MARKERS = 9;
+    public static final int ENTITY_LABELS = 10;
 
     /**
      * Packate receiver method to handle incoming messages.
@@ -87,6 +89,9 @@ public class CarpetPluginChannel {
         }
         if (CENTER_MARKERS == type) {
             CenterMarker.update(data);
+        }
+        if (ENTITY_LABELS == type) {
+            EntityLabels.update(data);
         }
     }
 

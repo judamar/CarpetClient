@@ -28,6 +28,7 @@ public class MainRender {
                 VillageMarker.RenderVillages(partialTicks);
             }
             CenterMarker.render(partialTicks);
+            EntityLabels.render(partialTicks);
         } finally {
             mutex.unlock();
         }
