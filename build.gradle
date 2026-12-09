@@ -24,7 +24,7 @@ buildscript {
 
 apply plugin: 'java'
 
-version = "v1.4e-aq2"
+version = "v1.4e-aq3"
 group = "Carpet Team"
 archivesBaseName = "Carpet Client"
 

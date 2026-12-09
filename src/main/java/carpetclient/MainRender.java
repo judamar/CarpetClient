@@ -29,6 +29,7 @@ public class MainRender {
             }
             CenterMarker.render(partialTicks);
             EntityLabels.render(partialTicks);
+            LiquidPockets.render(partialTicks);
         } finally {
             mutex.unlock();
         }
